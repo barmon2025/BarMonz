@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestor de Registros</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+</head>
+<body>
+    <div class="container mt-5">
+        <h1 class="text-center">Gestor de Registros</h1>
+
+        <!-- Formulario para añadir registros -->
+        <form id="registroForm" class="mb-4">
+            <div class="row">
+                <div class="col-md-4">
+                    <input type="text" id="nombre" class="form-control" placeholder="Nombre" required>
+                </div>
+                <div class="col-md-4">
+                    <input type="text" id="telefono" class="form-control" placeholder="Teléfono" required>
+                </div>
+                <div class="col-md-4">
+                    <input type="email" id="email" class="form-control" placeholder="Email" required>
+                </div>
+            </div>
+            <button type="submit" class="btn btn-success mt-3">Añadir Registro</button>
+        </form>
+
+        <!-- Tabla para visualizar registros -->
+        <table class="table table-bordered">
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Teléfono</th>
+                    <th>Email</th>
+                </tr>
+            </thead>
+            <tbody id="tablaRegistros"></tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
